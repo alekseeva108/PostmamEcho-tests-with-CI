@@ -15,7 +15,7 @@ class TestGetRequests:
     def test_get_status_code(self):
         """GET /get должен возвращать статус 200"""
         response = requests.get(f"{BASE_URL}/get")
-        assert response.status_code == 200
+        assert response.status_code == 999
 
     def test_get_response_is_json(self):
         """GET /get должен возвращать валидный JSON"""
